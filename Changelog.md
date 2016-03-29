@@ -7,11 +7,11 @@ In previous versions of react-super-select.  When onChange was fired and no valu
 []
 ```
 
-As of v0.4.0 the onChange handler will be called with 
+As of v0.4.0, when the user has not made any selections, the onChange handler will be called with 
 ```js
 undefined
 ```
-when the user has not made any selections
+
 
 ## 0.1.14
 
