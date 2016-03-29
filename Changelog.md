@@ -3,9 +3,9 @@
 - Change to return values sent to onChange handler</strong></p>
 
 In previous versions of react-super-select.  When onChange was fired and no values were set.  The onChange callback would be called with an empty array
-```js []```
+```[]```
 
-As of v0.4.0 the onChange handler will be called with ```js undefined ```
+As of v0.4.0 the onChange handler will be called with ```undefined ```
 when the user has not made any selections
 
 ## 0.1.14
